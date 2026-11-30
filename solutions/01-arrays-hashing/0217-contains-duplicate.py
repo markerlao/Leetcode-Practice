@@ -2,17 +2,17 @@
 217. Contains Duplicate  (Easy)  -  Arrays & Hashing
 https://leetcode.com/problems/contains-duplicate/
 
-The problem: given a list of ints, return True if any number shows up more than once.
+The problem: Given a list of integers, return True if any number appears more than once.
 
 TLDR
-- "have I seen this before?" -> hash set. lookup + insert are both O(1) on average
-- check BEFORE adding, otherwise every number "matches" itself
-- can return early the moment we hit a dupe, no need to scan the rest
+- "Have I seen this before?" calls for a hash set. Lookup and insert are both O(1) on average.
+- Check before adding, otherwise every number "matches" itself.
+- Return as soon as a duplicate turns up. There is no need to scan the rest.
 
 Key learning points
-- brute force is comparing every pair -> O(n^2). sorting first gets O(n log n) since dupes end up next to each other
-- set trades O(n) extra memory for O(n) time. this time vs space tradeoff comes up in like every array question
-- one liner works too: len(set(nums)) != len(nums), but it always builds the whole set (no early exit)
+- Brute force compares every pair, which is O(n^2). Sorting first gets O(n log n), since duplicates end up side by side.
+- The set trades O(n) extra memory for O(n) time. This time vs space tradeoff comes up in almost every array question.
+- len(set(nums)) != len(nums) works as a one-liner, but it always builds the whole set with no early exit.
 
 Time: O(n)   Space: O(n)
 """
@@ -24,12 +24,12 @@ class Solution:
         seen = set()
 
         for n in nums:
-            # already in the set -> we've seen this number before
+            # Already in the set -> we've seen this number before
             if n in seen:
                 return True
             seen.add(n)
 
-        # made it through the whole list, everything was unique
+        # Made it through the whole list, everything was unique
         return False
 
 
@@ -42,5 +42,5 @@ if __name__ == "__main__":
     print("all good")
 
 
-# My reflection (after trying it myself on LC):
+# My reflection (after trying it myself on LeetCode):
 #

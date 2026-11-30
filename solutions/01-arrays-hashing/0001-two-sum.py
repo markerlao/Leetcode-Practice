@@ -2,19 +2,19 @@
 1. Two Sum  (Easy)  -  Arrays & Hashing
 https://leetcode.com/problems/two-sum/
 
-The problem: given nums and a target, return the indices of the two numbers that add up to target.
-There's always exactly one answer and you can't use the same element twice.
+The problem: Given a list of numbers and a target, return the indices of the two numbers that add
+up to the target. There is always exactly one answer, and the same element cannot be used twice.
 
 TLDR
-- for each number, the one I need is target - num. so the question becomes "have I seen that before?"
-- hashmap of value -> index. check for the complement FIRST, then store the current number
-- one pass, the answer pops out as soon as we reach the second number of the pair
+- For each number, the partner I need is target - num. The question becomes "Have I seen it before?"
+- Keep a hashmap of value -> index. Check for the partner first, then store the current number.
+- One pass is enough. The answer appears as soon as I reach the second number of the pair.
 
 Key learning points
-- brute force = two nested loops checking every pair, O(n^2)
-- sort + two pointers is O(n log n) but sorting messes up the original indices, which is what we return
-- storing after checking is what stops a number pairing with itself (e.g. target 6, num 3)
-- "a + b = target" -> "look up target - a" is THE hashmap trick. 3Sum, 4Sum, subarray sum = k all build on it
+- Brute force checks every pair with two nested loops, which is O(n^2).
+- Sorting with two pointers gets O(n log n), but sorting scrambles the indices, and the indices are the answer.
+- Storing after checking is what stops a number pairing with itself (e.g. target 6, num 3).
+- Turning "a + b = target" into "look up target - a" is the key hashmap trick. 3Sum and Subarray Sum Equals K build on it.
 
 Time: O(n)   Space: O(n)
 """
@@ -23,16 +23,16 @@ from typing import List
 
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
-        prev = {}  # value -> index, for everything we've walked past
+        prev = {}  # Value -> index, for everything we've walked past
 
         for i, n in enumerate(nums):
             diff = target - n
-            # the partner we need is already in the map
+            # The partner we need is already in the map
             if diff in prev:
                 return [prev[diff], i]
             prev[n] = i
 
-        return []  # problem says this never happens, but just in case
+        return []  # Problem says this never happens, but just in case
 
 
 if __name__ == "__main__":
@@ -44,5 +44,5 @@ if __name__ == "__main__":
     print("all good")
 
 
-# My reflection (after trying it myself on LC):
+# My reflection (after trying it myself on LeetCode):
 #
