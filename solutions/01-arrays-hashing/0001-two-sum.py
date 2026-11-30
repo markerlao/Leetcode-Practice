@@ -42,7 +42,3 @@ if __name__ == "__main__":
     assert s.twoSum([3, 3], 6) == [0, 1]
     assert s.twoSum([-1, -2, -3, -4, -5], -8) == [2, 4]
     print("all good")
-
-
-# My reflection (after trying it myself on LeetCode):
-#

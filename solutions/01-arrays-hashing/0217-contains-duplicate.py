@@ -40,7 +40,3 @@ if __name__ == "__main__":
     assert s.containsDuplicate([1, 1, 1, 3, 3, 4, 3, 2, 4, 2]) is True
     assert s.containsDuplicate([7]) is False
     print("all good")
-
-
-# My reflection (after trying it myself on LeetCode):
-#

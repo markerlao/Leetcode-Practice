@@ -43,7 +43,3 @@ if __name__ == "__main__":
     assert sol.isAnagram("a", "ab") is False
     assert sol.isAnagram("aacc", "ccac") is False
     print("all good")
-
-
-# My reflection (after trying it myself on LeetCode):
-#
