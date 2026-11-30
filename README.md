@@ -3,16 +3,16 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 0 / 150**
+**Progress: 3 / 150**
 
 
 ## Arrays & Hashing
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | - |
-| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | - |
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | - |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [0217-contains-duplicate.py](solutions/01-arrays-hashing/0217-contains-duplicate.py) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [0242-valid-anagram.py](solutions/01-arrays-hashing/0242-valid-anagram.py) |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [0001-two-sum.py](solutions/01-arrays-hashing/0001-two-sum.py) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | - |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | - |
 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | - |
