@@ -28,7 +28,7 @@ class Solution:
 
         count = {}
         for i in range(len(s)):
-            # S adds to the count, t takes away from it
+            # s adds to the count, t takes away from it
             count[s[i]] = count.get(s[i], 0) + 1
             count[t[i]] = count.get(t[i], 0) - 1
 
