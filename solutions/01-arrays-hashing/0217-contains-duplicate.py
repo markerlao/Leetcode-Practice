@@ -16,12 +16,10 @@ Key learning points
 
 Time: O(n)   Space: O(n)
 """
-from typing import List
-
 
 #my code
 class Solution:
-    def containsDuplicate(self, nums: List[int]) -> bool:
+    def containsDuplicate(self, nums):
         seen = set()
 
         for n in nums:

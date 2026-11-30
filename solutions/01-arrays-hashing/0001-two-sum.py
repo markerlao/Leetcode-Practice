@@ -18,20 +18,18 @@ Key learning points
 
 Time: O(n)   Space: O(n)
 """
-from typing import List
-
 
 #my code
 class Solution:
-    def twoSum(self, nums: List[int], target: int) -> List[int]:
-        prev = {}  # Value -> index, for everything we've walked past
+    def twoSum(self, nums, target):
+        prev = {}  # Maps each number we've walked past to its index
 
-        for i, n in enumerate(nums):
-            diff = target - n
+        for i in range(len(nums)):
+            diff = target - nums[i]
             # The partner we need is already in the map
             if diff in prev:
                 return [prev[diff], i]
-            prev[n] = i
+            prev[nums[i]] = i
 
         return []  # Problem says this never happens, but just in case
 

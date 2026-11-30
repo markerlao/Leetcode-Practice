@@ -8,7 +8,7 @@ The problem: Given two strings s and t, return True if t uses exactly the same l
 TLDR
 - An anagram means the same character counts, so I count the letters in both and compare.
 - Different lengths mean an instant False, which saves work.
-- One dict is enough: +1 for each letter in s, -1 for each letter in t. Everything should end at 0.
+- Count the letters of s in a dict, then use them up with t. If a letter runs out, it's not an anagram.
 
 Key learning points
 - Sorting both strings and comparing also works in O(n log n). It is the easiest version to write if I blank in an interview.
@@ -22,19 +22,28 @@ Time: O(n)   Space: O(1) since at most 26 different keys
 
 #my code
 class Solution:
-    def isAnagram(self, s: str, t: str) -> bool:
+    def isAnagram(self, s, t):
         # Can't be an anagram if one string has more letters
         if len(s) != len(t):
             return False
 
+        # Count how many times each letter appears in s
         count = {}
-        for i in range(len(s)):
-            # s adds to the count, t takes away from it
-            count[s[i]] = count.get(s[i], 0) + 1
-            count[t[i]] = count.get(t[i], 0) - 1
+        for c in s:
+            if c in count:
+                count[c] += 1
+            else:
+                count[c] = 1
 
-        # If every letter cancelled out, the counts matched
-        return all(c == 0 for c in count.values())
+        # Use up the letters with t
+        for c in t:
+            # t has a letter s doesn't have, or has too many of it
+            if c not in count or count[c] == 0:
+                return False
+            count[c] -= 1
+
+        # Same length and nothing ran out, so the counts match exactly
+        return True
 
 
 if __name__ == "__main__":
