@@ -20,6 +20,7 @@ Time: O(n)   Space: O(1) since at most 26 different keys
 """
 
 
+#my code
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         # Can't be an anagram if one string has more letters
@@ -38,8 +39,10 @@ class Solution:
 
 if __name__ == "__main__":
     sol = Solution()
+    # Examples from the LeetCode problem
     assert sol.isAnagram("anagram", "nagaram") is True
     assert sol.isAnagram("rat", "car") is False
+    # My own extra edge cases
     assert sol.isAnagram("a", "ab") is False
     assert sol.isAnagram("aacc", "ccac") is False
     print("all good")

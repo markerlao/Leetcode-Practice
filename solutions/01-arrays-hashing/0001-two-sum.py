@@ -21,6 +21,7 @@ Time: O(n)   Space: O(n)
 from typing import List
 
 
+#my code
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
         prev = {}  # Value -> index, for everything we've walked past
@@ -37,8 +38,10 @@ class Solution:
 
 if __name__ == "__main__":
     s = Solution()
+    # Examples from the LeetCode problem
     assert s.twoSum([2, 7, 11, 15], 9) == [0, 1]
     assert s.twoSum([3, 2, 4], 6) == [1, 2]
     assert s.twoSum([3, 3], 6) == [0, 1]
+    # My own extra edge cases
     assert s.twoSum([-1, -2, -3, -4, -5], -8) == [2, 4]
     print("all good")

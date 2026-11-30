@@ -19,6 +19,7 @@ Time: O(n)   Space: O(n)
 from typing import List
 
 
+#my code
 class Solution:
     def containsDuplicate(self, nums: List[int]) -> bool:
         seen = set()
@@ -35,8 +36,10 @@ class Solution:
 
 if __name__ == "__main__":
     s = Solution()
+    # Examples from the LeetCode problem
     assert s.containsDuplicate([1, 2, 3, 1]) is True
     assert s.containsDuplicate([1, 2, 3, 4]) is False
     assert s.containsDuplicate([1, 1, 1, 3, 3, 4, 3, 2, 4, 2]) is True
+    # My own extra edge cases
     assert s.containsDuplicate([7]) is False
     print("all good")
