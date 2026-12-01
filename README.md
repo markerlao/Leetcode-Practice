@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 3 / 150**
+**Progress: 5 / 150**
 
 
 ## Arrays & Hashing
@@ -13,8 +13,8 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [0217-contains-duplicate.py](solutions/01-arrays-hashing/0217-contains-duplicate.py) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [0242-valid-anagram.py](solutions/01-arrays-hashing/0242-valid-anagram.py) |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [0001-two-sum.py](solutions/01-arrays-hashing/0001-two-sum.py) |
-| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | - |
-| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | - |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | [0049-group-anagrams.py](solutions/01-arrays-hashing/0049-group-anagrams.py) |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [0347-top-k-frequent-elements.py](solutions/01-arrays-hashing/0347-top-k-frequent-elements.py) |
 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | - |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | - |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | - |
