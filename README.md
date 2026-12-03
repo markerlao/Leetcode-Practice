@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 7 / 150**
+**Progress: 8 / 150**
 
 
 ## Arrays & Hashing
@@ -17,7 +17,7 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [0347-top-k-frequent-elements.py](solutions/01-arrays-hashing/0347-top-k-frequent-elements.py) |
 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | [0271-encode-and-decode-strings.py](solutions/01-arrays-hashing/0271-encode-and-decode-strings.py) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [0238-product-of-array-except-self.py](solutions/01-arrays-hashing/0238-product-of-array-except-self.py) |
-| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | - |
+| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | [0036-valid-sudoku.py](solutions/01-arrays-hashing/0036-valid-sudoku.py) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | - |
 
 ## Two Pointers
