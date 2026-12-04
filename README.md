@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 9 / 150**
+**Progress: 11 / 150**
 
 
 ## Arrays & Hashing
@@ -24,8 +24,8 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
-| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | - |
-| 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | - |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | [0125-valid-palindrome.py](solutions/02-two-pointers/0125-valid-palindrome.py) |
+| 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | [0167-two-sum-ii-input-array-is-sorted.py](solutions/02-two-pointers/0167-two-sum-ii-input-array-is-sorted.py) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | - |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | - |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | - |
