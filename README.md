@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 13 / 150**
+**Progress: 14 / 150**
 
 
 ## Arrays & Hashing
@@ -28,7 +28,7 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | [0167-two-sum-ii-input-array-is-sorted.py](solutions/02-two-pointers/0167-two-sum-ii-input-array-is-sorted.py) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | [0015-3sum.py](solutions/02-two-pointers/0015-3sum.py) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | [0011-container-with-most-water.py](solutions/02-two-pointers/0011-container-with-most-water.py) |
-| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | - |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [0042-trapping-rain-water.py](solutions/02-two-pointers/0042-trapping-rain-water.py) |
 
 ## Sliding Window
 
