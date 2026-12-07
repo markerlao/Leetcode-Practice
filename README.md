@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 14 / 150**
+**Progress: 15 / 150**
 
 
 ## Arrays & Hashing
@@ -34,7 +34,7 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
-| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | - |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | [0121-best-time-to-buy-and-sell-stock.py](solutions/03-sliding-window/0121-best-time-to-buy-and-sell-stock.py) |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | - |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | - |
 | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | - |
