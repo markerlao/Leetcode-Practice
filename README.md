@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 20 / 150**
+**Progress: 22 / 150**
 
 
 ## Arrays & Hashing
@@ -45,8 +45,8 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
-| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | - |
-| 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | - |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | [0020-valid-parentheses.py](solutions/04-stack/0020-valid-parentheses.py) |
+| 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | [0155-min-stack.py](solutions/04-stack/0155-min-stack.py) |
 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | - |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | - |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | - |
