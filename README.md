@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 22 / 150**
+**Progress: 24 / 150**
 
 
 ## Arrays & Hashing
@@ -47,8 +47,8 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 |---|---|---|---|
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | [0020-valid-parentheses.py](solutions/04-stack/0020-valid-parentheses.py) |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | [0155-min-stack.py](solutions/04-stack/0155-min-stack.py) |
-| 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | - |
-| 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | - |
+| 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | [0150-evaluate-reverse-polish-notation.py](solutions/04-stack/0150-evaluate-reverse-polish-notation.py) |
+| 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | [0022-generate-parentheses.py](solutions/04-stack/0022-generate-parentheses.py) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | - |
 | 853 | [Car Fleet](https://leetcode.com/problems/car-fleet/) | Medium | - |
 | 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | - |
