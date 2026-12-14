@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 26 / 150**
+**Progress: 27 / 150**
 
 
 ## Arrays & Hashing
@@ -51,7 +51,7 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | [0022-generate-parentheses.py](solutions/04-stack/0022-generate-parentheses.py) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | [0739-daily-temperatures.py](solutions/04-stack/0739-daily-temperatures.py) |
 | 853 | [Car Fleet](https://leetcode.com/problems/car-fleet/) | Medium | [0853-car-fleet.py](solutions/04-stack/0853-car-fleet.py) |
-| 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | - |
+| 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | [0084-largest-rectangle-in-histogram.py](solutions/04-stack/0084-largest-rectangle-in-histogram.py) |
 
 ## Binary Search
 
