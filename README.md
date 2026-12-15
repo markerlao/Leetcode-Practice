@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 27 / 150**
+**Progress: 28 / 150**
 
 
 ## Arrays & Hashing
@@ -57,7 +57,7 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
-| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | - |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [0704-binary-search.py](solutions/05-binary-search/0704-binary-search.py) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | - |
 | 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | - |
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | - |
