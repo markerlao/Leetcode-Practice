@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 31 / 150**
+**Progress: 32 / 150**
 
 
 ## Arrays & Hashing
@@ -61,7 +61,7 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | [0074-search-a-2d-matrix.py](solutions/05-binary-search/0074-search-a-2d-matrix.py) |
 | 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | [0875-koko-eating-bananas.py](solutions/05-binary-search/0875-koko-eating-bananas.py) |
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | [0153-find-minimum-in-rotated-sorted-array.py](solutions/05-binary-search/0153-find-minimum-in-rotated-sorted-array.py) |
-| 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | - |
+| 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | [0033-search-in-rotated-sorted-array.py](solutions/05-binary-search/0033-search-in-rotated-sorted-array.py) |
 | 981 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Medium | - |
 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | - |
 
