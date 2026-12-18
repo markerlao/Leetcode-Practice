@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 33 / 150**
+**Progress: 34 / 150**
 
 
 ## Arrays & Hashing
@@ -63,7 +63,7 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | [0153-find-minimum-in-rotated-sorted-array.py](solutions/05-binary-search/0153-find-minimum-in-rotated-sorted-array.py) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | [0033-search-in-rotated-sorted-array.py](solutions/05-binary-search/0033-search-in-rotated-sorted-array.py) |
 | 981 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Medium | [0981-time-based-key-value-store.py](solutions/05-binary-search/0981-time-based-key-value-store.py) |
-| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | - |
+| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | [0004-median-of-two-sorted-arrays.py](solutions/05-binary-search/0004-median-of-two-sorted-arrays.py) |
 
 ## Linked List
 
