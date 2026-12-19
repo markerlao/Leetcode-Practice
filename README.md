@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 36 / 150**
+**Progress: 37 / 150**
 
 
 ## Arrays & Hashing
@@ -71,7 +71,7 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 |---|---|---|---|
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | [0206-reverse-linked-list.py](solutions/06-linked-list/0206-reverse-linked-list.py) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | [0021-merge-two-sorted-lists.py](solutions/06-linked-list/0021-merge-two-sorted-lists.py) |
-| 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | - |
+| 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | [0141-linked-list-cycle.py](solutions/06-linked-list/0141-linked-list-cycle.py) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | - |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | - |
 | 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | - |
