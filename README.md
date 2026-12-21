@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 39 / 150**
+**Progress: 41 / 150**
 
 
 ## Arrays & Hashing
@@ -74,8 +74,8 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | [0141-linked-list-cycle.py](solutions/06-linked-list/0141-linked-list-cycle.py) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | [0143-reorder-list.py](solutions/06-linked-list/0143-reorder-list.py) |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | [0019-remove-nth-node-from-end-of-list.py](solutions/06-linked-list/0019-remove-nth-node-from-end-of-list.py) |
-| 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | - |
-| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | - |
+| 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | [0138-copy-list-with-random-pointer.py](solutions/06-linked-list/0138-copy-list-with-random-pointer.py) |
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | [0002-add-two-numbers.py](solutions/06-linked-list/0002-add-two-numbers.py) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | - |
 | 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | - |
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | - |
