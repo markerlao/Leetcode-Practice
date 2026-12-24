@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 44 / 150**
+**Progress: 45 / 150**
 
 
 ## Arrays & Hashing
@@ -79,7 +79,7 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | [0287-find-the-duplicate-number.py](solutions/06-linked-list/0287-find-the-duplicate-number.py) |
 | 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | [0146-lru-cache.py](solutions/06-linked-list/0146-lru-cache.py) |
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | [0023-merge-k-sorted-lists.py](solutions/06-linked-list/0023-merge-k-sorted-lists.py) |
-| 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | - |
+| 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | [0025-reverse-nodes-in-k-group.py](solutions/06-linked-list/0025-reverse-nodes-in-k-group.py) |
 
 ## Trees
 
