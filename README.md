@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 45 / 150**
+**Progress: 48 / 150**
 
 
 ## Arrays & Hashing
@@ -85,9 +85,9 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
-| 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | - |
-| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | - |
-| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | - |
+| 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | [0226-invert-binary-tree.py](solutions/07-trees/0226-invert-binary-tree.py) |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | [0104-maximum-depth-of-binary-tree.py](solutions/07-trees/0104-maximum-depth-of-binary-tree.py) |
+| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | [0543-diameter-of-binary-tree.py](solutions/07-trees/0543-diameter-of-binary-tree.py) |
 | 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | - |
 | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | - |
 | 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | Easy | - |
