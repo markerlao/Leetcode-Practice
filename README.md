@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 51 / 150**
+**Progress: 52 / 150**
 
 
 ## Arrays & Hashing
@@ -91,7 +91,7 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 | 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | [0110-balanced-binary-tree.py](solutions/07-trees/0110-balanced-binary-tree.py) |
 | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | [0100-same-tree.py](solutions/07-trees/0100-same-tree.py) |
 | 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | Easy | [0572-subtree-of-another-tree.py](solutions/07-trees/0572-subtree-of-another-tree.py) |
-| 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | - |
+| 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | [0235-lowest-common-ancestor-of-a-binary-search-tree.py](solutions/07-trees/0235-lowest-common-ancestor-of-a-binary-search-tree.py) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | - |
 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | - |
 | 1448 | [Count Good Nodes in Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/) | Medium | - |
