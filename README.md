@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 53 / 150**
+**Progress: 55 / 150**
 
 
 ## Arrays & Hashing
@@ -93,8 +93,8 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 | 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | Easy | [0572-subtree-of-another-tree.py](solutions/07-trees/0572-subtree-of-another-tree.py) |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | [0235-lowest-common-ancestor-of-a-binary-search-tree.py](solutions/07-trees/0235-lowest-common-ancestor-of-a-binary-search-tree.py) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | [0102-binary-tree-level-order-traversal.py](solutions/07-trees/0102-binary-tree-level-order-traversal.py) |
-| 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | - |
-| 1448 | [Count Good Nodes in Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/) | Medium | - |
+| 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | [0199-binary-tree-right-side-view.py](solutions/07-trees/0199-binary-tree-right-side-view.py) |
+| 1448 | [Count Good Nodes in Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/) | Medium | [1448-count-good-nodes-in-binary-tree.py](solutions/07-trees/1448-count-good-nodes-in-binary-tree.py) |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | - |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | - |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | - |
