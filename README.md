@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 57 / 150**
+**Progress: 58 / 150**
 
 
 ## Arrays & Hashing
@@ -97,7 +97,7 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 | 1448 | [Count Good Nodes in Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/) | Medium | [1448-count-good-nodes-in-binary-tree.py](solutions/07-trees/1448-count-good-nodes-in-binary-tree.py) |
 | 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | [0098-validate-binary-search-tree.py](solutions/07-trees/0098-validate-binary-search-tree.py) |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | [0230-kth-smallest-element-in-a-bst.py](solutions/07-trees/0230-kth-smallest-element-in-a-bst.py) |
-| 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | - |
+| 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | [0105-construct-binary-tree-from-preorder-and-inorder-traversal.py](solutions/07-trees/0105-construct-binary-tree-from-preorder-and-inorder-traversal.py) |
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | - |
 | 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | - |
 
