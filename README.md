@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 59 / 150**
+**Progress: 60 / 150**
 
 
 ## Arrays & Hashing
@@ -99,7 +99,7 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | [0230-kth-smallest-element-in-a-bst.py](solutions/07-trees/0230-kth-smallest-element-in-a-bst.py) |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | [0105-construct-binary-tree-from-preorder-and-inorder-traversal.py](solutions/07-trees/0105-construct-binary-tree-from-preorder-and-inorder-traversal.py) |
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | [0124-binary-tree-maximum-path-sum.py](solutions/07-trees/0124-binary-tree-maximum-path-sum.py) |
-| 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | - |
+| 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | [0297-serialize-and-deserialize-binary-tree.py](solutions/07-trees/0297-serialize-and-deserialize-binary-tree.py) |
 
 ## Tries
 
