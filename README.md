@@ -3,7 +3,7 @@
 Working through the [NeetCode 150](https://neetcode.io/practice) in order, in Python.
 Each file has the problem link, my TLDR + key tricks, the solution with comments, and a few asserts so I can run it.
 
-**Progress: 60 / 150**
+**Progress: 62 / 150**
 
 
 ## Arrays & Hashing
@@ -105,8 +105,8 @@ Each file has the problem link, my TLDR + key tricks, the solution with comments
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
-| 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | - |
-| 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | - |
+| 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | [0208-implement-trie-prefix-tree.py](solutions/08-tries/0208-implement-trie-prefix-tree.py) |
+| 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | [0211-design-add-and-search-words-data-structure.py](solutions/08-tries/0211-design-add-and-search-words-data-structure.py) |
 | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | - |
 
 ## Heap / Priority Queue
